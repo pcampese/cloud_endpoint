@@ -1,0 +1,7 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/api/dashboard" },
+    { "source": "/dashboard_landscape.png", "destination": "/api/dashboard" },
+    { "source": "/dashboard.png", "destination": "/api/dashboard?orientation=portrait" }
+  ]
+}
